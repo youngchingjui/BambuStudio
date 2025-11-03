@@ -1,0 +1,15 @@
+{
+    "type": "filament",
+    "name": "PolyLite PLA @BBL P2S 0.2 nozzle",
+    "inherits": "PolyLite PLA @BBL X1C",
+    "from": "system",
+    "setting_id": "GFSL25_13",
+    "instantiation": "true",
+    "filament_max_volumetric_speed": [
+        "1.6",
+        "1.6"
+    ],
+    "compatible_printers": [
+        "Bambu Lab P2S 0.2 nozzle"
+    ]
+}
